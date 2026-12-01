@@ -27,12 +27,10 @@ def main(path="01.txt"):
     text = file.read(path)
     counts = frequency_counter(text)
 
-    print(counts)
     sorted_counts = [
         int(k) for k, _ in sorted(counts.items(), key=lambda item: item[1])
     ]
-    print(sorted_counts[3:])
-    print(multiply(sorted_counts[3:]))
+    print(f"Result: {multiply(sorted_counts[-3:])}")
 
 
 if __name__ == "__main__":
